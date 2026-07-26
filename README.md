@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛒 ShopEasy - E-Commerce Website
 
 
@@ -121,3 +122,7 @@ Developed as part of **InternPe Web Development Internship**.
 - Product Search
 - Backend Integration
 - Database Connection
+=======
+# E-Commerce-Website
+A responsive E-Commerce website built using HTML, CSS, and JavaScript with product listings, cart functionality, and dynamic price calculation
+>>>>>>> 0565b2f47d9fdde64eceb92674d84f3065306b43
